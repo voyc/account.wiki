@@ -32,4 +32,5 @@ Welcome to the account wiki!
   * check input format of username and password only on Register, not on Login
   * allow developers a way to use simple usernames and passwords
   * provide a guest/guest login account
+* error sending email with code for password reset
 
