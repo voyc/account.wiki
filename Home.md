@@ -28,3 +28,8 @@ Welcome to the account wiki!
     * email pending.  after a few days or minutes.
 * allow a logged-in user to manually backout a reset or email change
     * is necessary?  or can repeat forgot, change, register
+* input format checking
+  * check input format of username and password only on Register, not on Login
+  * allow developers a way to use simple usernames and passwords
+  * provide a guest/guest login account
+
